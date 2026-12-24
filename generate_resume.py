@@ -160,14 +160,15 @@ def generate():
     skills = [
         ("Programming Languages", "Java (17/21), C, Python, PHP, JavaScript, SQL"),
         ("Backend", "Spring Boot, Spring Security, JWT/TOTP, JPA/Hibernate, Flyway, Redis, REST APIs"),
-        ("Frontend", "React 19, Vite, Tailwind CSS, Zustand, React Query, HTML5/CSS3"),
+        ("Frontend", "React 19, Vite, Tailwind CSS, Zustand, React Query, STOMP/SockJS, Node.js, HTML5/CSS3"),
         ("Databases and BI", "PostgreSQL, MySQL, MongoDB, Oracle PL/SQL, Power BI, Pandas, Scikit-learn"),
-        ("Tools and Practices", "Git, GitHub, Maven, Docker, Postman, JUnit 5, Agile/Scrum, QA"),
-        ("Systems and Security", "Linux CLI, OS Hardening, Hardware, Cyber Security (ICDL), AI Essentials (ICDL), VAPT"),
+        ("Tools and Practices", "Git, GitHub, Maven, Docker, Postman, OpenAPI, JUnit 5, Agile/Scrum, QA"),
+        ("Systems, Security and AI", "Linux/Windows CLI, OS Hardening, Hardware, Cyber Security (ICDL), AI Essentials (ICDL), VAPT"),
+        ("Digital Competence (ICDL)", "Documents, Spreadsheets, Presentation, Computer & Online Essentials"),
         ("Languages", "French (Native), English (Professional Working Proficiency)"),
     ]
     for label, skills_text in skills:
-        paragraph(f"{label}: {skills_text}", size=8.3, leading=9.8)
+        paragraph(f"{label}: {skills_text}", size=8.1, leading=9.5)
 
     section("Selected Projects")
     project(

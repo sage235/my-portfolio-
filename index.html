@@ -1999,8 +1999,8 @@ const CONTENT = {
   about: () => `<div class="kicker">${L('Hut I · About me','Case I · À propos')}</div><h2 id="modalTitle">${L('The mind behind the code','L’esprit derrière le code')}</h2>
     <p>${L(`I'm a <strong>software engineering student at AUCA</strong> (Adventist University of Central Africa) in Kigali, Rwanda, graduating in 2027.`,
            `Je suis en <strong>licence de génie logiciel à l’AUCA</strong> (Adventist University of Central Africa) à Kigali, au Rwanda, avec un diplôme prévu en 2027.`)}</p>
-    <p>${L('I like building backends that are reliable, secure and fast: careful data models, clean architecture, and tests that catch problems before users do. Java and Spring Boot are my home ground, with PHP, JavaScript and several databases around them.',
-           'J’aime construire des backends fiables, sécurisés et rapides : modèles de données soignés, architecture propre et tests qui détectent les problèmes avant les utilisateurs. Java et Spring Boot sont mon terrain de prédilection, avec PHP, JavaScript et plusieurs bases de données autour.')}</p>
+    <p>${L('I like building backends and full-stack apps that are reliable, secure and fast: careful data models, clean architecture, and tests that catch problems before users do. Java and Spring Boot are my home ground, alongside C, Python, React, PHP, JavaScript and relational/NoSQL databases.',
+           'J’aime construire des backends et des applications full-stack fiables, sécurisés et rapides : modèles de données soignés, architecture propre et tests qui détectent les problèmes avant les utilisateurs. Java et Spring Boot sont mon terrain de prédilection, aux côtés de C, Python, React, PHP, JavaScript et de bases relationnelles/NoSQL.')}</p>
     <div class="quote">${L('“Good architecture is invisible: it lets data move quickly and safely.”','« Une bonne architecture est invisible : elle permet aux données de circuler vite et en sécurité. »')}</div>
     <div class="actions" style="margin-top:24px">
       <a class="btn" href="mailto:lesageasdodji@gmail.com">✉️ lesageasdodji@gmail.com</a>
@@ -2013,26 +2013,26 @@ const CONTENT = {
     <div class="grid">${PROJECTS.map(projCard).join('')}</div>`,
   skills: () => `<div class="kicker">${L('Hut III · The Granary','Case III · Le Grenier')}</div><h2 id="modalTitle">${L('Tools and skills','Outils et compétences')}</h2>
     <div class="grid">
-      <div class="card"><h4>${L('Backend and data','Backend et données')}</h4><ul class="skill-list">
-        <li><b>Java 17 / 21 & C :</b> ${L('OOP, streams, compilers, data structures','POO, streams, compilateurs, structures de données')}</li>
+      <div class="card"><h4>${L('Backend and languages','Backend et langages')}</h4><ul class="skill-list">
+        <li><b>Java 17 / 21 :</b> ${L('OOP, streams, multithreading','POO, streams, multithreading')}</li>
         <li><b>Spring Boot :</b> JPA, Security, JWT, TOTP, ${L('Flyway, Redis, REST APIs','Flyway, Redis, API REST')}</li>
-        <li><b>${L('Databases','Bases de données')} :</b> PostgreSQL, MySQL, MongoDB, Oracle PL/SQL</li>
-        <li><b>${L('Data & BI','Données & BI')} :</b> Python (Pandas, Scikit-learn), Power BI</li></ul></div>
-      <div class="card"><h4>${L('Quality, systems and web','Qualité, systèmes et web')}</h4><ul class="skill-list">
+        <li><b>C &amp; Python :</b> ${L('compilers, data structures, Pandas, Scikit-learn','compilateurs, structures de données, Pandas, Scikit-learn')}</li>
+        <li><b>${L('Databases & BI','Bases de données & BI')} :</b> PostgreSQL, MySQL, MongoDB, Oracle PL/SQL, Power BI</li></ul></div>
+      <div class="card"><h4>${L('Frontend, web and quality','Frontend, web et qualité')}</h4><ul class="skill-list">
+        <li><b>React 19 &amp; Web :</b> Vite, Tailwind CSS, Zustand, React Query, STOMP/SockJS, Node.js, PHP, HTML5</li>
         <li><b>${L('Testing','Tests')} :</b> ${L('JUnit 5, unit tests, test plans, QA','JUnit 5, tests unitaires, plans de test, QA')}</li>
-        <li><b>${L('Systems & Security','Systèmes & Sécurité')} :</b> OS Architecture, Hardware, Cyber Security (ICDL), VAPT, Linux</li>
-        <li><b>Web :</b> React 19, JavaScript, Node.js, PHP, HTML5, Tailwind CSS</li>
-        <li><b>${L('Tools & AI','Outils & IA')} :</b> Git, GitHub, Maven, Postman, Docker, AI Essentials (ICDL)</li></ul></div>
-      <div class="card"><h4>${L('Languages spoken','Langues parlées')}</h4><ul class="skill-list">
-        <li><b>${L('French','Français')} :</b> ${L('Native','Natif')}</li>
-        <li><b>${L('English','Anglais')} :</b> ${L('Professional working proficiency','Niveau professionnel')}</li>
-        
-      </ul></div>
-      <div class="card"><h4>${L('Currently learning','En cours d’apprentissage')}</h4><ul class="skill-list">
-        <li><b>Docker :</b> ${L('containerisation & local dev environments','conteneurisation & environnements locaux')}</li>
-        <li><b>React :</b> ${L('building interactive frontends','interfaces interactives')}</li>
-        <li><b>AWS :</b> ${L('cloud basics, S3, EC2','notions cloud, S3, EC2')}</li>
-        <li><b>CI/CD :</b> GitHub Actions, ${L('automated pipelines','pipelines automatisés')}</li>
+        <li><b>${L('Tools & DevOps','Outils & DevOps')} :</b> Git, GitHub, Docker, Maven, Postman, OpenAPI</li>
+        <li><b>${L('Digital & Office (ICDL)','Bureautique & Numérique (ICDL)')} :</b> ${L('Documents, Spreadsheets, Presentation, Computer & Online Essentials','Documents, Tableurs, Présentations, Bases informatiques & web')}</li></ul></div>
+      <div class="card"><h4>${L('Systems, security and AI','Systèmes, sécurité et IA')}</h4><ul class="skill-list">
+        <li><b>${L('Systems','Systèmes')} :</b> ${L('OS architecture, Linux & Windows CLI, computer hardware','architecture OS, CLI Linux & Windows, matériel informatique')}</li>
+        <li><b>${L('Security','Sécurité')} :</b> Cyber Security (ICDL), VAPT, ${L('Linux hardening, networking, Bucket4j','durcissement Linux, réseaux, Bucket4j')}</li>
+        <li><b>${L('AI','IA')} :</b> AI Essentials (ICDL)</li>
+        <li><b>${L('Languages spoken','Langues parlées')} :</b> ${L('French (Native), English (Professional)','Français (Natif), Anglais (Professionnel)')}</li></ul></div>
+      <div class="card"><h4>${L('Currently deepening','En cours d’approfondissement')}</h4><ul class="skill-list">
+        <li><b>Cloud :</b> ${L('cloud fundamentals, AWS (S3, EC2), deployment','fondamentaux cloud, AWS (S3, EC2), déploiement')}</li>
+        <li><b>DevOps &amp; CI/CD :</b> GitHub Actions, ${L('Docker workflows, automated pipelines','workflows Docker, pipelines automatisés')}</li>
+        <li><b>${L('Application Security','Sécurité applicative')} :</b> ${L('OWASP, hardening, rate limiting & auditing','OWASP, durcissement, limitation de débit & audit')}</li>
+        <li><b>AI :</b> ${L('applied AI tools and engineering workflows','outils IA appliqués et workflows d’ingénierie')}</li>
       </ul></div>
     </div>`,
   school: () => `<div class="kicker">${L('Hut IV · The School','Case IV · L’École')}</div><h2 id="modalTitle">${L('Where I learn','Là où j’apprends')}</h2>
