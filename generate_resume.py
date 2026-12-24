@@ -163,9 +163,9 @@ def generate():
         ("Frontend", "React 19, Vite, Tailwind CSS, Zustand, React Query, STOMP/SockJS, Node.js, HTML5/CSS3"),
         ("Databases and BI", "PostgreSQL, MySQL, MongoDB, Oracle PL/SQL, Power BI, Pandas, Scikit-learn"),
         ("Tools and Practices", "Git, GitHub, Maven, Docker, Postman, OpenAPI, JUnit 5, Agile/Scrum, QA"),
-        ("Systems, Security and AI", "Linux/Windows CLI, OS Hardening, Hardware, Cyber Security (ICDL), AI Essentials (ICDL), VAPT"),
+        ("Systems, Security and AI", "Linux/Windows CLI, OS Hardening, Hardware, IT Customer Support, Cyber Security (ICDL), AI Essentials (ICDL), VAPT"),
         ("Digital Competence (ICDL)", "Documents, Spreadsheets, Presentation, Computer & Online Essentials"),
-        ("Languages", "French (Native), English (Professional Working Proficiency)"),
+        ("Languages", "French (Native), English (Professional Working Proficiency, AUCA EPC Certified)"),
     ]
     for label, skills_text in skills:
         paragraph(f"{label}: {skills_text}", size=8.1, leading=9.5)
@@ -238,15 +238,17 @@ def generate():
 
     section("Certifications")
     certifications = [
+        "IT Customer Support Basics - Cisco Networking Academy - 24 Dec 2026",
         "ICDL Certificate of Digital Competence (All 6 CORE modules: Computer & Online Essentials, Documents, Spreadsheets, Presentation, Cyber Security, AI Essentials) - ICDL Foundation - Candidate No. RW10026367 - 23 Dec 2026",
         "ICDL Profile Certificate (6 modules completed) - ICDL Africa - Candidate No. RW10026367 - 23 Dec 2026",
+        "English Proficiency Certificate (EPC I & II, 45 hrs) - AUCA English Language Centre - Cert No. AUCA-EPC-112026-27232 - 17 Nov 2026",
         "Python Essentials 1 - Cisco Networking Academy and Python Institute - 08 Nov 2026",
         "Freelancer Academy Certificate of Achievement - ALX Africa - 26 Oct 2026",
         "Operating Systems Basics - Cisco Networking Academy - 24 Oct 2026",
         "Computer Hardware Basics - Cisco Networking Academy - 13 Jun 2024",
     ]
     for certification in certifications:
-        paragraph(certification, size=8.1, leading=9.6)
+        paragraph(certification, size=8.0, leading=9.3)
 
     if y < 36:
         raise ValueError(f"Resume content exceeds the one-page layout (bottom position: {y:.1f}).")

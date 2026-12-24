@@ -599,6 +599,23 @@ const ht = h => HUT_TEXT[h.key][LANG];
 const CERTIFICATIONS = [
   {
     name: {
+      en: 'IT Customer Support Basics',
+      fr: 'Bases du Support Client IT'
+    },
+    issuer: 'Cisco Networking Academy',
+    year: '2026',
+    date: '24 Dec 2026',
+    certId: '9865d0d1-01cd-4b13-a18f-60bb6a97bfdd',
+    desc: {
+      en: 'Foundational IT support certification covering help desk workflows, troubleshooting methodology, customer communication, ticketing systems, and resolving common hardware, software, and connectivity issues. Signed by Lynn Bloomer, Director.',
+      fr: 'Certification fondamentale en support IT couvrant les workflows help desk, la méthodologie de dépannage, la communication client, la gestion des tickets et la résolution des problèmes matériels, logiciels et réseau. Signée par Lynn Bloomer, Directrice.'
+    },
+    url: 'https://www.netacad.com/certificates/9865d0d1-01cd-4b13-a18f-60bb6a97bfdd',
+    file: 'mycertification/IT_Customer_Support_Basics_certificate_aslesage90-gmail-com_9865d0d1-01cd-4b13-a18f-60bb6a97bfdd.pdf',
+    badge: 'Cisco Networking Academy'
+  },
+  {
+    name: {
       en: 'ICDL Certificate of Digital Competence',
       fr: 'ICDL Certificate of Digital Competence'
     },
@@ -630,6 +647,24 @@ const CERTIFICATIONS = [
     },
     file: 'mycertification/ICDL Profile Certificate - Le Sage Asdodji (1).pdf',
     badge: 'ICDL Africa'
+  },
+  {
+    name: {
+      en: 'English Proficiency Certificate',
+      fr: 'Certificat de Maîtrise de l’Anglais (EPC)'
+    },
+    issuer: 'AUCA English Language Centre',
+    year: '2026',
+    date: '17 Nov 2026',
+    certId: 'AUCA-EPC-112026-27232',
+    idLabel: { en: 'Certificate No.', fr: 'N° de certificat' },
+    desc: {
+      en: 'Intermediate competence in English Proficiency Certificate I and II (45 hours of training and formal certification exam). Student No. 27232. Signed by Prof. Kayigema Jacques (ELC Director) and Dr. Claver Ndahayo (DVCA).',
+      fr: 'Compétence intermédiaire validée pour les cours English Proficiency Certificate I et II (45 heures de formation et examen officiel). N° étudiant 27232. Signé par Prof. Kayigema Jacques (Directeur ELC) et Dr. Claver Ndahayo (DVCA).'
+    },
+    url: 'https://edulink.auca.ac.rw/verify-certificate?code=AUCA-EPC-112026-27232',
+    file: 'mycertification/EPC_Certificate_27232.pdf',
+    badge: 'AUCA ELC'
   },
   {
     name: {
@@ -2024,10 +2059,10 @@ const CONTENT = {
         <li><b>${L('Tools & DevOps','Outils & DevOps')} :</b> Git, GitHub, Docker, Maven, Postman, OpenAPI</li>
         <li><b>${L('Digital & Office (ICDL)','Bureautique & Numérique (ICDL)')} :</b> ${L('Documents, Spreadsheets, Presentation, Computer & Online Essentials','Documents, Tableurs, Présentations, Bases informatiques & web')}</li></ul></div>
       <div class="card"><h4>${L('Systems, security and AI','Systèmes, sécurité et IA')}</h4><ul class="skill-list">
-        <li><b>${L('Systems','Systèmes')} :</b> ${L('OS architecture, Linux & Windows CLI, computer hardware','architecture OS, CLI Linux & Windows, matériel informatique')}</li>
+        <li><b>${L('Systems','Systèmes')} :</b> ${L('OS architecture, Linux & Windows CLI, hardware, IT support','architecture OS, CLI Linux & Windows, matériel, support IT')}</li>
         <li><b>${L('Security','Sécurité')} :</b> Cyber Security (ICDL), VAPT, ${L('Linux hardening, networking, Bucket4j','durcissement Linux, réseaux, Bucket4j')}</li>
         <li><b>${L('AI','IA')} :</b> AI Essentials (ICDL)</li>
-        <li><b>${L('Languages spoken','Langues parlées')} :</b> ${L('French (Native), English (Professional)','Français (Natif), Anglais (Professionnel)')}</li></ul></div>
+        <li><b>${L('Languages spoken','Langues parlées')} :</b> ${L('French (Native), English (Professional · AUCA EPC)','Français (Natif), Anglais (Professionnel · AUCA EPC)')}</li></ul></div>
       <div class="card"><h4>${L('Currently deepening','En cours d’approfondissement')}</h4><ul class="skill-list">
         <li><b>Cloud :</b> ${L('cloud fundamentals, AWS (S3, EC2), deployment','fondamentaux cloud, AWS (S3, EC2), déploiement')}</li>
         <li><b>DevOps &amp; CI/CD :</b> GitHub Actions, ${L('Docker workflows, automated pipelines','workflows Docker, pipelines automatisés')}</li>
