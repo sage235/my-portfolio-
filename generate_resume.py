@@ -138,9 +138,9 @@ def generate():
     pdf.text("F1", 10.0, left, y, "SOFTWARE ENGINEERING STUDENT | BACKEND DEVELOPER")
     y -= 14
     paragraph(
-        "lesageasdodji@gmail.com | +250 735 562 281 | LinkedIn: linkedin.com/in/le-sage-asdodji",
-        size=8.4,
-        leading=10.2,
+        "lesageasdodji@gmail.com | +250 735 562 281 | LinkedIn: linkedin.com/in/le-sage-asdodji-8b2982456",
+        size=8.2,
+        leading=10.0,
     )
     paragraph(
         "GitHub: github.com/sage235 | Portfolio: sage235.github.io/my-portfolio-",
@@ -158,58 +158,69 @@ def generate():
 
     section("Technical Skills")
     skills = [
-        ("Programming Languages", "Java (17/21), Python, PHP, JavaScript, SQL"),
-        ("Backend", "Spring Boot, Spring Security, JPA/Hibernate, REST APIs, Microservices"),
-        ("Databases", "PostgreSQL, MySQL, MongoDB, Database Normalization"),
-        ("Tools and Practices", "Git, GitHub Actions, Maven, Postman, Agile/Scrum, Unit Testing, Quality Assurance"),
-        ("Systems and Security", "Linux CLI, Windows Administration, OS Hardening, VAPT Fundamentals"),
+        ("Programming Languages", "Java (17/21), C, Python, PHP, JavaScript, SQL"),
+        ("Backend", "Spring Boot, Spring Security, JWT/TOTP, JPA/Hibernate, Flyway, Redis, REST APIs"),
+        ("Frontend", "React 19, Vite, Tailwind CSS, Zustand, React Query, HTML5/CSS3"),
+        ("Databases and BI", "PostgreSQL, MySQL, MongoDB, Oracle PL/SQL, Power BI, Pandas, Scikit-learn"),
+        ("Tools and Practices", "Git, GitHub, Maven, Docker, Postman, JUnit 5, Agile/Scrum, QA"),
+        ("Systems and Security", "Linux CLI, OS Hardening, Hardware, Cyber Security (ICDL), AI Essentials (ICDL), VAPT"),
         ("Languages", "French (Native), English (Professional Working Proficiency)"),
     ]
     for label, skills_text in skills:
-        paragraph(f"{label}: {skills_text}", size=8.8, leading=10.6)
+        paragraph(f"{label}: {skills_text}", size=8.3, leading=9.8)
 
     section("Selected Projects")
     project(
         "Pharma Finder",
         "Java, Spring Boot, PostgreSQL, REST APIs",
         [
-            "Built a platform for searching prescription medicines and finding nearby pharmacies.",
-            "Designed PostgreSQL schemas and RESTful order endpoints for inventory checks and delivery dispatch.",
+            "Built a platform for searching prescription medicines, locating pharmacies, and ordering for delivery or pickup.",
         ],
         "github.com/sage235/pharmaback",
     )
     project(
-        "LockSave - Secure Digital Wallet",
-        "Java, Spring Boot, Spring Security",
+        "LockSave - Savings and Digital Wallet",
+        "Java 17, Spring Boot 3.5, PostgreSQL, Redis, Flyway, JWT/TOTP, React",
         [
-            "Developed a digital wallet using double-entry accounting, atomic transactions, and balance guarantees.",
-            "Implemented authentication, cryptographic safeguards, and role-based authorization.",
+            "Built a savings and wallet app with period-locked withdrawals, Bucket4j rate limiting, and a React frontend (locksavefront).",
         ],
         "github.com/sage235/locksave",
     )
     project(
-        "Restaurant Management Platform",
-        "Java, Spring Boot, REST APIs, SQL",
-        ["Built backend services for menu management, order workflows, and billing analytics."],
-        "github.com/sage235/restaurant-backend",
+        "Restaurant Platform",
+        "React 19, Zustand, React Query, STOMP/SockJS WebSockets, Tailwind CSS, Chart.js",
+        [
+            "Developed menus, real-time order updates, QR code ordering, and analytics dashboards paired with a REST API backend.",
+        ],
+        "github.com/sage235/restaurant-frontend",
+    )
+    project(
+        "Data Structures Project (C)",
+        "C, Compilers, AST, Stack-Based Algorithms, CLI & GUI",
+        [
+            "Built a Moisture Compiler (lexer, parser, AST, evaluator, codegen) and an expression converter with CLI and GUI modes.",
+        ],
+        "github.com/sage235/DATA_STRUCTURES_PROJECT",
     )
     project(
         "Rent House Management Platform",
-        "Spring Boot, PostgreSQL, Hibernate, RBAC",
-        ["Built rental management features including hierarchical locations, role-based access, and lease contracts."],
-        "github.com/sage235",
+        "Java 17, Spring Boot 4, PostgreSQL, Hibernate, JUnit 5",
+        [
+            "Built rental management with multi-role users, amenities, and hierarchical Rwanda locations (province to village).",
+        ],
+        "github.com/sage235/Rent-midterm_27232_C",
     )
     project(
         "Hotel Management and Booking System",
-        "PHP, MySQL",
+        "PHP, MySQL, JavaScript",
         ["Developed room availability, guest authentication, and management analytics features."],
         "github.com/sage235",
     )
     project(
-        "Football Data Analytics and VAPT Security Lab",
-        "Python, Pandas, Linux",
-        ["Created ETL and statistical visualization pipelines and performed network vulnerability assessments."],
-        "github.com/sage235",
+        "Football Data Analytics (Big Data Capstone)",
+        "Python, Pandas, Matplotlib, Scikit-learn, Power BI",
+        ["Analyzed football match outcomes (goals, shots, fouls) with Python analytics notebooks and an interactive Power BI dashboard."],
+        "github.com/sage235/big-data-football-project",
     )
 
     section("Education")
@@ -226,13 +237,15 @@ def generate():
 
     section("Certifications")
     certifications = [
+        "ICDL Certificate of Digital Competence (All 6 CORE modules: Computer & Online Essentials, Documents, Spreadsheets, Presentation, Cyber Security, AI Essentials) - ICDL Foundation - Candidate No. RW10026367 - 23 Dec 2026",
+        "ICDL Profile Certificate (6 modules completed) - ICDL Africa - Candidate No. RW10026367 - 23 Dec 2026",
         "Python Essentials 1 - Cisco Networking Academy and Python Institute - 08 Nov 2026",
         "Freelancer Academy Certificate of Achievement - ALX Africa - 26 Oct 2026",
         "Operating Systems Basics - Cisco Networking Academy - 24 Oct 2026",
         "Computer Hardware Basics - Cisco Networking Academy - 13 Jun 2024",
     ]
     for certification in certifications:
-        paragraph(certification, size=8.6, leading=10.2)
+        paragraph(certification, size=8.1, leading=9.6)
 
     if y < 36:
         raise ValueError(f"Resume content exceeds the one-page layout (bottom position: {y:.1f}).")

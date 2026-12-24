@@ -450,7 +450,7 @@ body[data-theme="night"] .when{color:#8fd19a}
   <div class="tools">
     <span class="chip" id="progress">Explored 0/7</span>
     <div class="lang" role="group" data-tl="langAria" aria-label="Language"><button data-lang="en" aria-pressed="true">EN</button><button data-lang="fr" aria-pressed="false">FR</button></div>
-    <a class="ibtn links" href="https://www.linkedin.com/in/le-sage-asdodji/" target="_blank" rel="noopener" data-tl="ariaIn" aria-label="LinkedIn profile" title="LinkedIn">in</a>
+    <a class="ibtn links" href="https://www.linkedin.com/in/le-sage-asdodji-8b2982456" target="_blank" rel="noopener" data-tl="ariaIn" aria-label="LinkedIn profile" title="LinkedIn">in</a>
     <a class="ibtn links" href="https://github.com/sage235" target="_blank" rel="noopener" data-tl="ariaGh" aria-label="GitHub profile" title="GitHub">
       <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.19-1.49 3.15-1.18 3.15-1.18.63 1.58.24 2.75.12 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
     </a>
@@ -578,8 +578,8 @@ const HUTS = [
 const HUT_TEXT = {
   about:   { en:{sign:['Hut I','About me'], label:'About', name:'the Hut of Wisdom', blurb:'Who I am and how I work'},
              fr:{sign:['Case I','À propos'], label:'À propos', name:'la Case de la Sagesse', blurb:'Qui je suis et ma façon de travailler'} },
-  workshop:{ en:{sign:['Hut II','The Workshop'], label:'Projects', name:'the Workshop', blurb:'7 projects built so far'},
-             fr:{sign:['Case II',"L'Atelier"], label:'Projets', name:"l'Atelier", blurb:'7 projets réalisés'} },
+  workshop:{ en:{sign:['Hut II','The Workshop'], label:'Projects', name:'the Workshop', blurb:'8 projects built so far'},
+             fr:{sign:['Case II',"L'Atelier"], label:'Projets', name:"l'Atelier", blurb:'8 projets réalisés'} },
   skills:  { en:{sign:['Hut III','The Granary'], label:'Skills', name:'the Granary', blurb:'My tools and skills'},
              fr:{sign:['Case III','Le Grenier'], label:'Compétences', name:'le Grenier', blurb:'Mes outils et compétences'} },
   school:  { en:{sign:['Hut IV','The School'], label:'Education', name:'the School', blurb:'Where I study'},
@@ -597,6 +597,40 @@ const ht = h => HUT_TEXT[h.key][LANG];
    (name / issuer / desc can be a plain string or {en:'…', fr:'…'})
 ===================================================== */
 const CERTIFICATIONS = [
+  {
+    name: {
+      en: 'ICDL Certificate of Digital Competence',
+      fr: 'ICDL Certificate of Digital Competence'
+    },
+    issuer: 'ICDL Foundation',
+    year: '2026',
+    date: '23 Dec 2026',
+    certId: 'RW10026367',
+    idLabel: { en: 'Candidate No.', fr: 'N° candidat' },
+    desc: {
+      en: 'Successfully passed all six ICDL CORE modules: Computer & Online Essentials, Documents, Spreadsheets, Presentation, Cyber Security, and AI Essentials. Signed by Damien O’Sullivan, CEO, ICDL Foundation.',
+      fr: 'Réussite des six modules ICDL CORE : Computer & Online Essentials, Documents, Spreadsheets, Presentation, Cyber Security et AI Essentials. Signé par Damien O’Sullivan, CEO, ICDL Foundation.'
+    },
+    file: 'mycertification/ICDL Certificate of Digital Competence - Le Sage Asdodji.pdf',
+    badge: 'ICDL CORE'
+  },
+  {
+    name: {
+      en: 'ICDL Profile Certificate',
+      fr: 'ICDL Profile Certificate'
+    },
+    issuer: 'ICDL Africa',
+    year: '2026',
+    date: '23 Dec 2026',
+    certId: 'RW10026367',
+    idLabel: { en: 'Candidate No.', fr: 'N° candidat' },
+    desc: {
+      en: 'Official module transcript issued by ICDL Africa: Computer & Online Essentials (Win10/Chrome/Gmail 1.0, 18 Dec 2026), Documents (MS Office 2016 6.0, 18 Dec 2026), Cyber Security (3.0, 20 Dec 2026), AI Essentials (2.0, 20 Dec 2026), Presentation (MS Office 2016 6.0, 23 Dec 2026), and Spreadsheets (MS Office 2016 6.0, 23 Dec 2026).',
+      fr: 'Relevé officiel des modules délivré par ICDL Africa : Computer & Online Essentials (Win10/Chrome/Gmail 1.0, 18 déc. 2026), Documents (MS Office 2016 6.0, 18 déc. 2026), Cyber Security (3.0, 20 déc. 2026), AI Essentials (2.0, 20 déc. 2026), Presentation (MS Office 2016 6.0, 23 déc. 2026) et Spreadsheets (MS Office 2016 6.0, 23 déc. 2026).'
+    },
+    file: 'mycertification/ICDL Profile Certificate - Le Sage Asdodji (1).pdf',
+    badge: 'ICDL Africa'
+  },
   {
     name: {
       en: 'Python Essentials 1',
@@ -667,7 +701,7 @@ const CERTIFICATIONS = [
     badge: 'Cisco Networking Academy'
   }
 ];
-const SIG = 'ASDODJI Le Sage\nlesageasdodji@gmail.com · +250 735 562 281\nLinkedIn: linkedin.com/in/le-sage-asdodji · GitHub: github.com/sage235';
+const SIG = 'ASDODJI Le Sage\nlesageasdodji@gmail.com · +250 735 562 281\nLinkedIn: linkedin.com/in/le-sage-asdodji-8b2982456 · GitHub: github.com/sage235';
 const LETTERS = [
   { id:'job', title:{en:'Internship / job', fr:'Stage / emploi'},
     roleDefault:{en:'an open position', fr:'à un poste ouvert'},
@@ -1919,21 +1953,24 @@ const PROJECTS = [
   { name:'Pharma Finder', tag:'Backend · PostgreSQL',
     text:{en:'Search for a medicine, find nearby pharmacies that stock it, then order for delivery or pickup and pay. Built to work across several countries.', fr:'Recherchez un médicament, trouvez les pharmacies proches qui l’ont en stock, puis commandez en livraison ou en retrait et payez. Conçu pour fonctionner dans plusieurs pays.'},
     tech:{en:['PostgreSQL','REST API','Multi-country'], fr:['PostgreSQL','API REST','Multi-pays']}, url:'https://github.com/sage235/pharmaback' },
-  { name:'LockSave', tag:{en:'Wallet · Backend', fr:'Portefeuille · Backend'},
-    text:{en:'A digital wallet (porte-monnaie) application built over 600 commits, focused on keeping balances and transactions safe.', fr:'Une application de portefeuille numérique (porte-monnaie) développée sur plus de 600 commits, centrée sur la sécurité des soldes et des transactions.'},
-    tech:{en:['Backend','Wallet','Security'], fr:['Backend','Portefeuille','Sécurité']}, url:'https://github.com/sage235/locksave' },
-  { name:'Restaurant Backend', tag:'Backend · API',
-    text:{en:'The server side of a restaurant platform: menus, orders and the data behind them.', fr:'Le côté serveur d’une plateforme de restaurant : menus, commandes et les données qui les soutiennent.'},
-    tech:{en:['Backend','REST API'], fr:['Backend','API REST']}, url:'https://github.com/sage235/restaurant-backend' },
+  { name:'LockSave', tag:{en:'Savings & Wallet · Full-Stack', fr:'Épargne & Portefeuille · Full-Stack'},
+    text:{en:'A savings management and digital wallet app helping users manage deposits and period-locked withdrawals with JWT, TOTP 2FA, Redis, Flyway migrations, Bucket4j rate limiting, and a React frontend (locksavefront).', fr:'Application d’épargne et de portefeuille numérique permettant de gérer les dépôts et retraits à période bloquée avec JWT, 2FA TOTP, Redis, migrations Flyway, limitation Bucket4j et un frontend React (locksavefront).'},
+    tech:{en:['Java 17','Spring Boot 3.5','PostgreSQL','Redis','React'], fr:['Java 17','Spring Boot 3.5','PostgreSQL','Redis','React']}, url:'https://github.com/sage235/locksave' },
+  { name:'Restaurant Platform', tag:{en:'Full-Stack · Real-Time', fr:'Full-Stack · Temps réel'},
+    text:{en:'Menus, live orders, QR code ordering and analytics built with React 19, Zustand, React Query, STOMP/SockJS WebSockets and Chart.js (paired with a backend REST API).', fr:'Menus, commandes en direct, commande par QR code et analytique avec React 19, Zustand, React Query, WebSockets STOMP/SockJS et Chart.js (avec une API REST backend).'},
+    tech:{en:['React 19','Tailwind CSS','WebSockets','QR Codes'], fr:['React 19','Tailwind CSS','WebSockets','Codes QR']}, url:'https://github.com/sage235/restaurant-frontend' },
+  { name:'Data Structures Project (C)', tag:{en:'C · Compilers & Stacks', fr:'C · Compilateurs & Piles'},
+    text:{en:'Two C applications with both CLI and GUI: a Moisture Compiler (lexer, parser, AST, evaluator, code generator) and a stack-based expression converter.', fr:'Deux applications en C avec CLI et interface graphique : un compilateur Moisture (lexer, parser, AST, évaluateur, génération de code) et un convertisseur d’expressions basé sur des piles.'},
+    tech:{en:['C','Compiler','AST','CLI & GUI'], fr:['C','Compilateur','AST','CLI & GUI']}, url:'https://github.com/sage235/DATA_STRUCTURES_PROJECT' },
   { name:'Rent House Management', tag:'Spring Boot · PostgreSQL',
-    text:{en:'Rental platform with multi-role authentication, automated lease contracts and transactional integrity.', fr:'Plateforme de gestion locative avec authentification multi-rôles, contrats de bail automatisés et intégrité transactionnelle.'},
-    tech:['Java 17','Spring Boot','PostgreSQL'], url:'https://github.com/sage235' },
+    text:{en:'Rental platform with multi-role accounts, amenities management, and hierarchical Rwanda locations (province to village) using clean layered architecture and JUnit 5.', fr:'Plateforme locative avec comptes multi-rôles, gestion des équipements et localisations hiérarchiques (province au village), architecture en couches et tests JUnit 5.'},
+    tech:['Java 17','Spring Boot 4','PostgreSQL','JUnit 5'], url:'https://github.com/sage235/Rent-midterm_27232_C' },
   { name:'Hotel Management System', tag:'PHP · MySQL',
     text:{en:'Hotel booking with live availability, automated billing and an admin area.', fr:'Réservation d’hôtel avec disponibilités en direct, facturation automatisée et espace d’administration.'},
     tech:['PHP','MySQL','JavaScript'], url:'https://github.com/sage235' },
-  { name:'Football Data Analytics', tag:'Python · Data',
-    text:{en:'Data cleaning, exploratory analysis and predictive models on football match trends.', fr:'Nettoyage de données, analyse exploratoire et modèles prédictifs sur les tendances des matchs de football.'},
-    tech:['Python','Pandas','Colab'], url:'https://github.com/sage235' },
+  { name:'Football Data Analytics', tag:'Python · Power BI',
+    text:{en:'Big Data capstone analyzing football match outcomes (goals, shots, fouls) using Python, Pandas, Matplotlib, Scikit-learn, and an interactive Power BI dashboard.', fr:'Projet Big Data analysant les résultats de matchs de football (buts, tirs, fautes) avec Python, Pandas, Matplotlib, Scikit-learn et un tableau de bord Power BI interactif.'},
+    tech:['Python','Pandas','Scikit-learn','Power BI'], url:'https://github.com/sage235/big-data-football-project' },
   { name:'VAPT Security Lab', tag:{en:'Cybersecurity', fr:'Cybersécurité'},
     text:{en:'Vulnerability assessment on virtual machines, controlled exploitation and hardening guides.', fr:'Évaluation de vulnérabilités sur des machines virtuelles, exploitation contrôlée et guides de durcissement.'},
     tech:['Linux','Wireshark','Nmap'], url:'https://github.com/sage235' }
@@ -1950,7 +1987,7 @@ const certCard = c => `<div class="card cert-card">
   <div class="school-name">${esc(tx(c.issuer))}</div>
   ${c.image ? `<div class="cert-thumb"><img src="${esc(c.image)}" alt="${esc(tx(c.name))}" loading="lazy"/></div>` : ''}
   ${c.desc ? `<p>${esc(tx(c.desc))}</p>` : ''}
-  ${c.certId ? `<div class="cert-id-tag"><span>${L('Credential ID','ID du certificat')} :</span> <code>${esc(c.certId)}</code></div>` : ''}
+  ${c.certId ? `<div class="cert-id-tag"><span>${c.idLabel ? tx(c.idLabel) : L('Credential ID','ID du certificat')} :</span> <code>${esc(c.certId)}</code></div>` : ''}
   ${c.placeholder ? `<span class="ph">${L('Example · edit in the code','Exemple · à modifier dans le code')}</span>` : ''}
   <div class="cert-actions">
     ${c.url ? `<a class="lnk" href="${esc(c.url)}" target="_blank" rel="noopener">${L('Verify credential ↗','Vérifier le certificat ↗')}</a>` : ''}
@@ -1967,25 +2004,25 @@ const CONTENT = {
     <div class="quote">${L('“Good architecture is invisible: it lets data move quickly and safely.”','« Une bonne architecture est invisible : elle permet aux données de circuler vite et en sécurité. »')}</div>
     <div class="actions" style="margin-top:24px">
       <a class="btn" href="mailto:lesageasdodji@gmail.com">✉️ lesageasdodji@gmail.com</a>
-      <a class="btn in" href="https://www.linkedin.com/in/le-sage-asdodji/" target="_blank" rel="noopener">LinkedIn · le-sage-asdodji</a>
+      <a class="btn in" href="https://www.linkedin.com/in/le-sage-asdodji-8b2982456" target="_blank" rel="noopener">LinkedIn · le-sage-asdodji</a>
       <a class="btn gh" href="https://github.com/sage235" target="_blank" rel="noopener">GitHub · sage235</a>
       <a class="btn alt" href="ASDODJI_Le_Sage_Resume.pdf" download="ASDODJI_Le_Sage_Resume.pdf">📄 ${L('Download my resume (PDF)','Télécharger mon CV (PDF)')}</a>
     </div>`,
-  workshop: () => `<div class="kicker">${L('Hut II · The Workshop','Case II · L’Atelier')}</div><h2 id="modalTitle">${L('Seven things I\'ve built','Sept réalisations')}</h2>
+  workshop: () => `<div class="kicker">${L('Hut II · The Workshop','Case II · L’Atelier')}</div><h2 id="modalTitle">${L('Eight things I\'ve built','Huit réalisations')}</h2>
     <p>${L('Each one solves a concrete problem. All are linked to GitHub—click any card to explore the code.','Chacune répond à un problème concret. Toutes sont liées à GitHub—cliquez sur une carte pour explorer le code.')}</p>
     <div class="grid">${PROJECTS.map(projCard).join('')}</div>`,
   skills: () => `<div class="kicker">${L('Hut III · The Granary','Case III · Le Grenier')}</div><h2 id="modalTitle">${L('Tools and skills','Outils et compétences')}</h2>
     <div class="grid">
       <div class="card"><h4>${L('Backend and data','Backend et données')}</h4><ul class="skill-list">
-        <li><b>Java 17 / 21 :</b> ${L('OOP, streams, multithreading','POO, streams, multithreading')}</li>
-        <li><b>Spring Boot :</b> JPA, Security, ${L('REST controllers','contrôleurs REST')}</li>
-        <li><b>${L('Databases','Bases de données')} :</b> PostgreSQL, MySQL, MongoDB</li>
-        <li><b>APIs :</b> OpenAPI, Postman</li></ul></div>
+        <li><b>Java 17 / 21 & C :</b> ${L('OOP, streams, compilers, data structures','POO, streams, compilateurs, structures de données')}</li>
+        <li><b>Spring Boot :</b> JPA, Security, JWT, TOTP, ${L('Flyway, Redis, REST APIs','Flyway, Redis, API REST')}</li>
+        <li><b>${L('Databases','Bases de données')} :</b> PostgreSQL, MySQL, MongoDB, Oracle PL/SQL</li>
+        <li><b>${L('Data & BI','Données & BI')} :</b> Python (Pandas, Scikit-learn), Power BI</li></ul></div>
       <div class="card"><h4>${L('Quality, systems and web','Qualité, systèmes et web')}</h4><ul class="skill-list">
-        <li><b>${L('Testing','Tests')} :</b> ${L('unit tests, test plans, QA','tests unitaires, plans de test, QA')}</li>
-        <li><b>${L('Systems & Security','Systèmes & Sécurité')} :</b> OS Architecture, Hardware, VAPT, ${L('Linux hardening, networking','durcissement Linux, réseaux')}</li>
-        <li><b>Web :</b> PHP, JavaScript, HTML5, ${L('modern CSS','CSS moderne')}</li>
-        <li><b>${L('Tools & Scripting','Outils & Scripting')} :</b> Python, Git, GitHub, Maven, Pandas</li></ul></div>
+        <li><b>${L('Testing','Tests')} :</b> ${L('JUnit 5, unit tests, test plans, QA','JUnit 5, tests unitaires, plans de test, QA')}</li>
+        <li><b>${L('Systems & Security','Systèmes & Sécurité')} :</b> OS Architecture, Hardware, Cyber Security (ICDL), VAPT, Linux</li>
+        <li><b>Web :</b> React 19, JavaScript, Node.js, PHP, HTML5, Tailwind CSS</li>
+        <li><b>${L('Tools & AI','Outils & IA')} :</b> Git, GitHub, Maven, Postman, Docker, AI Essentials (ICDL)</li></ul></div>
       <div class="card"><h4>${L('Languages spoken','Langues parlées')}</h4><ul class="skill-list">
         <li><b>${L('French','Français')} :</b> ${L('Native','Natif')}</li>
         <li><b>${L('English','Anglais')} :</b> ${L('Professional working proficiency','Niveau professionnel')}</li>
@@ -2019,7 +2056,7 @@ const CONTENT = {
     <p class="open-to">${L('<strong>Open to:</strong> internships and junior roles, freelance backend work, software testing and QA, and coding mentorship.','<strong>Ouvert à :</strong> stages et postes juniors, missions backend en freelance, test logiciel et QA, et mentorat en programmation.')}</p>
     <div class="actions">
       <a class="btn" href="mailto:lesageasdodji@gmail.com">✉️ lesageasdodji@gmail.com</a>
-      <a class="btn in" href="https://www.linkedin.com/in/le-sage-asdodji/" target="_blank" rel="noopener">LinkedIn · le-sage-asdodji</a>
+      <a class="btn in" href="https://www.linkedin.com/in/le-sage-asdodji-8b2982456" target="_blank" rel="noopener">LinkedIn · le-sage-asdodji</a>
       <a class="btn gh" href="https://github.com/sage235" target="_blank" rel="noopener">GitHub · sage235</a>
       <a class="btn alt" href="tel:+250735562281">📞 +250 735 562 281</a>
       <a class="btn alt" href="ASDODJI_Le_Sage_Resume.pdf" download="ASDODJI_Le_Sage_Resume.pdf">📄 ${L('Download my resume (PDF)','Télécharger mon CV (PDF)')}</a>
